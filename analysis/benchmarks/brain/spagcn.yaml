@@ -1,0 +1,36 @@
+version: 3
+method: spagcn
+output_root: results/benchmark
+parameters:
+  p_values: [0.5]
+  seeds: [100]
+resolution_sweep:
+  start: 0.05
+  stop: 9.0
+  step: 0.05
+preprocessing:
+  min_cells: 3
+  filter_special_genes: true
+  normalize_per_cell: true
+  log1p: true
+adjacency:
+  histology: false
+  alpha: 1
+  beta: 49
+search_l:
+  start: 0.001
+  end: 1000
+  tol: 0.01
+  max_run: 100
+train:
+  init_spa: true
+  init: louvain
+  tol: 0.005
+  lr: 0.05
+  max_epochs: 200
+prediction_key: spagcn_pred
+outputs:
+  save_plot: true
+  plot:
+    dpi: 300
+    point_size: 1.0

@@ -1,0 +1,77 @@
+cell_type,broad_class
+"FB1b (lamina propria, bottom)",Stromal/Mesenchymal
+SMC (circular),Stromal/Mesenchymal
+Mesothelium,Stromal/Mesenchymal
+"FB2b (submucosa, Emilin2+)",Stromal/Mesenchymal
+SMC (longitudinal),Stromal/Mesenchymal
+Pericyte,Stromal/Mesenchymal
+SMC (muscularis mucosae),Stromal/Mesenchymal
+FB3 (muscularis externa),Stromal/Mesenchymal
+SMC (Tgfb3_hi),Stromal/Mesenchymal
+ICC (myenteric plexus),Stromal/Mesenchymal
+"FB2a (submucosa, Grem1+)",Stromal/Mesenchymal
+SMC (Npy2r+),Stromal/Mesenchymal
+ICC (deep muscular plexus),Stromal/Mesenchymal
+SMC (lamina propria),Stromal/Mesenchymal
+FB6 (Gfra2+),Stromal/Mesenchymal
+Telocyte (bottom),Stromal/Mesenchymal
+"FB1a (lamina propria, top)",Stromal/Mesenchymal
+ICC (intramuscular),Stromal/Mesenchymal
+ICC (submucosa),Stromal/Mesenchymal
+Telocyte (mid),Stromal/Mesenchymal
+Telocyte (top),Stromal/Mesenchymal
+Endothelial (venous),Endothelial/Vascular
+Endothelial (lymphatic),Endothelial/Vascular
+Endothelial (capillary),Endothelial/Vascular
+Endothelial (arterial),Endothelial/Vascular
+Macrophage (Lyve1+),Immune-Myeloid
+cDC2,Immune-Myeloid
+Monocyte,Immune-Myeloid
+Macrophage (Mrc1+),Immune-Myeloid
+Macrophage (Itgax+),Immune-Myeloid
+Macrophage (cycling),Immune-Myeloid
+cDC (Ccl22+),Immune-Myeloid
+cDC1,Immune-Myeloid
+cDC (Il22ra2+),Immune-Myeloid
+FDC,Immune-Myeloid
+Mast,Immune-Myeloid
+ILC2,Immune-Lymphoid
+ILC3,Immune-Lymphoid
+B (plasma),Immune-Lymphoid
+B (follicular),Immune-Lymphoid
+B (cycling),Immune-Lymphoid
+T (memory),Immune-Lymphoid
+"T (Cd4+, cycling)",Immune-Lymphoid
+T (Cd4+),Immune-Lymphoid
+T (Cd8+),Immune-Lymphoid
+"T (Cd8+, cycling)",Immune-Lymphoid
+Treg,Immune-Lymphoid
+NK,Immune-Lymphoid
+N,Immune-Lymphoid
+Enterocyte (mid),Epithelial
+Stem,Epithelial
+Paneth,Epithelial
+EC (bottom),Epithelial
+Goblet (bottom),Epithelial
+L,Epithelial
+Enterocyte (bottom),Epithelial
+Tuft,Epithelial
+Goblet (top),Epithelial
+Enterocyte (Scnn1g+),Epithelial
+Enterocyte (top),Epithelial
+EC (top),Epithelial
+Progenitor (Dll1+),Epithelial
+Progenitor (Lmx1a+),Epithelial
+Progenitor (Arx+),Epithelial
+Delta,Epithelial
+"Neuron5a (secretomotor, a)",Neuronal
+"Neuron4c (sensory, c)",Neuronal
+"Neuron4a (sensory, a)",Neuronal
+Neuron1 (excitatory motor),Neuronal
+"Neuron4b (sensory, b)",Neuronal
+"Neuron3a (interneuron, a)",Neuronal
+"Neuron2b (inhibitory motor, b)",Neuronal
+"Neuron2a (inhibitory motor, a)",Neuronal
+"Neuron3b (interneuron, b)",Neuronal
+Glia2 (Gfra3+),Glial
+Glia1 (Slc18a2+),Glial

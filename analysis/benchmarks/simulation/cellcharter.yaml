@@ -1,0 +1,39 @@
+output_root: results/benchmark
+grid:
+  ks:
+    start: 2
+    stop: 5
+    step: 1
+  n_layers: [3]
+  seeds: [0]
+expression:
+  counts_layer: null
+  min_gene_counts: 3
+  n_top_genes: null
+  hvg_flavor: seurat_v3
+  n_latent: 10
+  gene_likelihood: zinb
+  seed: 0
+  train:
+    max_epochs: 400
+    early_stopping: true
+    enable_progress_bar: false
+graph:
+  distance_percentile: 99.0
+features:
+  aggregation: mean
+model:
+  covariance_type: full
+  init_strategy: kmeans
+  convergence_tolerance: 0.001
+  covariance_regularization: 1.0e-6
+  batch_size: null
+  trainer_params:
+    max_epochs: 100
+    enable_progress_bar: false
+    logger: false
+execution:
+  resume: true
+  save_models: false
+cache:
+  rebuild: false

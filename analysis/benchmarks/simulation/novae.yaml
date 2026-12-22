@@ -1,0 +1,19 @@
+novae:
+  output_root: results/benchmark
+  method_subdir: novae
+  zero_shot: true
+  fine_tune: false
+  seed: 0
+  model_name: MICS-Lab/novae-mouse-0
+  reference: all
+  num_workers: 8
+  min_domains: 2
+  max_domains: 5
+  normalize_total: null
+  log1p: false
+  spatial_key: spatial
+  slide_key: null
+  radius: null
+  scale_to_microns: null
+  cache_latent: true
+  save_results_h5ad: true

@@ -1,0 +1,25 @@
+.venv/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.ipynb_checkpoints/
+*.h5ad
+*.pkl
+.env
+build/
+dist/
+demo_output/
+results/
+
+# Keep only the simulated benchmark example under version control.
+/data/*
+!/data/simulation/
+/data/simulation/*
+!/data/simulation/sim_hierarchical_sc3_new_v2_2.0_seed_153.h5ad
+*.h5
+*.hdf5
+*.pt
+*.ckpt

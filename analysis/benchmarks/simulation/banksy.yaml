@@ -1,0 +1,27 @@
+output_root: results/benchmark
+preprocessing:
+  matrix: X
+  min_cells_per_gene: 1
+  normalize_total: false
+  log1p: false
+  hvg:
+    enabled: false
+  zscore: true
+  zscore_clip: 10.0
+banksy:
+  max_m: [1]
+  k_geoms: [15]
+  lambdas: [0.4]
+  nbr_weight_decay: scaled_gaussian
+  variance_balance: false
+embedding:
+  pca_dim: 20
+  pca_seed: 0
+clustering:
+  leiden_nn: 50
+  seeds: [0]
+  resolutions: {start: 0.05, stop: 1.0, step: 0.05}
+runtime:
+  resume: true
+  cache_intermediates: true
+  continue_on_error: false
